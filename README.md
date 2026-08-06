@@ -43,9 +43,10 @@ One of my projects, a **Clinic Management System**, is deployed and actively use
 |---|---|---|
 | 🏥 [**Clinic Management System**](https://github.com/PatelVishakha-07/Clinic_Management_System) | C#, PostgreSQL, .NET | **Deployed — used by a real doctor daily** |
 | 🤖 [**AI Interview Question Generator**](https://github.com/PatelVishakha-07/InterviewPrepAI) | Django, Gemini API, MySQL | Role-specific questions, session history, export |
-| 📋 [**Face Recognition Attendance System**](https://github.com/PatelVishakha-07/online_ams) | Python, OpenCV, MySQL | Real-time face detection, auto attendance marking |
-| 🧾 **Invoice Generator** | C | Billing + automatic stock management for a general store |
-| ⏰ **Smart Event Reminder** | Kotlin, SQLite | Android app with scheduling and push notifications |
+| 📋 [**Face Recognition Attendance System**](https://github.com/PatelVishakha-07/online_ams) | Flutter, Python, MySQL | Multi-role auth, real-time attendance via face recognition |
+| ⏰ [**Smart Event Reminder**](https://github.com/PatelVishakha-07/Event_Reminder) | Kotlin, SQLite | Custom alarm tones, exact-time notifications, auto-archived history |
+| 📝 [**Notes Sharing Portal**](https://github.com/PatelVishakha-07/Notes_Sharing_Portal) | Laravel, PHP, Blade, MySQL | Web portal for uploading, browsing, and sharing academic notes |
+| 🧾 [**Invoice Generator**](https://github.com/PatelVishakha-07/Invoice-Generator) | C | Console billing system with automatic stock updates for a general store |
 
 ---
 
