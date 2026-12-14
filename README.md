@@ -50,6 +50,9 @@ One of my projects, a **Clinic Management System**, is deployed and actively use
 | Project | Tech | Highlight |
 |---|---|---|
 | 📄 [**ResumeIQ**](https://github.com/PatelVishakha-07/ResumeIQ) | Django, Gemini API, MySQL | ATS scoring, job description matching, AI bullet rewrites, DOCX export |
+| 🎗️ [**Breast Cancer Detection**](https://github.com/PatelVishakha-07/Cancer-Disease-Predictor) | Python, scikit-learn, KNN, Flask | Classifies tumours as benign or malignant, 95.6% test accuracy |
+| 📈 [**Placement Package Predictor**](https://github.com/PatelVishakha-07/package_predictor) | Python, scikit-learn, Flask | Linear regression web app that predicts placement package from CGPA |
+| 🎓 [**Student Marks Predictor**](https://github.com/PatelVishakha-07/Student_Marks_Predictor) | Python, scikit-learn, pandas | Exam score prediction with multiple linear regression |
 | 🏥 [**Clinic Management System**](https://github.com/PatelVishakha-07/Clinic_Management_System) | C#, PostgreSQL, .NET | **Deployed — used by a real doctor daily** |
 | 🤖 [**AI Interview Question Generator**](https://github.com/PatelVishakha-07/InterviewPrepAI) | Django, Gemini API, MySQL | Role-specific questions, session history, export |
 | 📋 [**Face Recognition Attendance System**](https://github.com/PatelVishakha-07/online_ams) | Flutter, Python, MySQL | Multi-role auth, real-time attendance via face recognition |
